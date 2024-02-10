@@ -29,5 +29,5 @@ That's it! You are now listening to a GameEvent, of course nothing will happen y
 ![debugtutorial-ezgif com-video-to-gif-converter](https://github.com/ectodrop/loop-game/assets/40843847/9a208a02-b009-49fb-bfb7-65fbe4a79877)
 
 # Triggering a GameEvent
-Similarly to how you Listen to a GameEvent you can also Invoke a GameEvent anywhere in code. In your Monobehaviour script all you need to do is add a reference to a GameEvent and then call .TriggerEvent() when the event should be for all listeners. You must drag and drop the ScriptableObject from your assets like you did when creating the listener.
+Similarly to how you Listen to a GameEvent you can also Invoke a GameEvent anywhere in code. In your Monobehaviour script all you need to do is add a reference to a GameEvent and then call .TriggerEvent() when the event should be triggered for all listeners. You must drag and drop the ScriptableObject from your assets like you did when creating the listener.
 
