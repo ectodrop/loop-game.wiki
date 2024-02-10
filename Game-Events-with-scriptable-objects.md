@@ -16,7 +16,7 @@ This should create a scriptable object in the current directory and you should n
 # Listening to a GameEvent
 In your Monobehaviour that wants to listen to the event, add a new field of type GameEvent and make it public, for the event that you want to trigger, make sure you call .addListener() and .removeListener() in OnEnable and OnDisable respectively.
 
-![image](https://github.com/ectodrop/loop-game/assets/40843847/440510e1-1788-478f-b3a8-ac63aea789ee)
+![image](https://github.com/ectodrop/loop-game/assets/40843847/f2bf81b8-19e3-4ae5-ba98-eb37cef4179c)
 
 Now in the inspector you can drag your GameEvent into the slot, or you can look it up in your asset folders by clicking the radio button on the left of the inspector field.
 
