@@ -11,7 +11,7 @@ Go into the asset menu and highlight create, at the very top there should be a S
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/eec501ce-e54f-4429-a2a3-0bc97c804abb)
 
-This should create a scriptable object in the current directory and you should name it something appropriate, in this case, I'll call it ExampleGameEvent
+This should create an instance of the class GameEvent in the current directory and you should name it something appropriate, in this case, I'll call it ExampleGameEvent
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/6cdea122-5d24-4201-877f-2fc15be562ed)
 
