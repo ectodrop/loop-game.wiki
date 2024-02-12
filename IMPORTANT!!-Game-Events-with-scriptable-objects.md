@@ -16,6 +16,7 @@ The most common way to do events is with a Publisher/Subscriber pattern. You sho
 This project uses a custom solution by using ScriptableObjects as our event system.
 
 Go into the asset menu, right-click, and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling its constructor, this instance will have all of its own variables and methods of the class GameEvents that can be invoked like any other object.
+
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/eec501ce-e54f-4429-a2a3-0bc97c804abb)
 
 This should create an instance of the class GameEvent in the current directory and you should name it something appropriate, in this case, I'll call it ExampleGameEvent. When you create a GameEvent it should be SINGULAR in use, for example if I want an event for when the power turns on and the back off I should create 2 GameEvents from the menu, one called "PowerOffEvent" and "PowerOnEvent".
