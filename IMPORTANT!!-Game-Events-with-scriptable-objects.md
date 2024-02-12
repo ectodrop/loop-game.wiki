@@ -13,6 +13,8 @@ To understand how we will be using events in this project you need to understand
 The most common way to do events is with a Publisher/Subscriber pattern. You should already be familiar with this through your OOP courses. But essentially, if an object called a "subscriber" wants to know of some event that happens it can add itself to a list of "listeners" and when the event actually happens, the publisher can just loop through the list of listeners and call a method on those listeners.
 
 # Creating a GameEvent
+This project uses a custom solution by using ScriptableObjects as our event system.
+
 Go into the asset menu and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling its constructor, this instance will have all the variables and methods of the class GameEvents that can be invoked like any other object.
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/eec501ce-e54f-4429-a2a3-0bc97c804abb)
