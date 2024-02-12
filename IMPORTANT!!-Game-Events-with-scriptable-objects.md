@@ -33,3 +33,7 @@ That's it! You are now listening to a GameEvent, of course nothing will happen y
 # Triggering a GameEvent
 Similarly to how you Listen to a GameEvent you can also Invoke a GameEvent anywhere in code. In your Monobehaviour script all you need to do is add a reference to a GameEvent and then call .TriggerEvent() when the event should be triggered for all listeners. You must drag and drop the ScriptableObject from your assets like you did when creating the listener.
 
+![image](https://github.com/ectodrop/loop-game/assets/40843847/2c2b324e-2926-4d1e-8a58-9657732abe5b)
+
+![image](https://github.com/ectodrop/loop-game/assets/40843847/5ffb8798-dc95-48fa-906e-330b3002b7b5)
+
