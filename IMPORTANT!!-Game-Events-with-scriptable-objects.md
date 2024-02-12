@@ -2,12 +2,12 @@ Game events are something that is a pain to deal with in any unity project. With
 
 The main thing ScriptableObjects provide us with is an object that does not need to live in the scene but can still be referenced by scripts as if it were a game object.
 
-In the "ScriptableObjects" folder you will find a folder called "Events" the base class "GameEvent" lives here.
+In the "ScriptableObjects" folder you will find a folder called "Events" and the base class "GameEvent" lives here.
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/f81de1e0-9111-4bb0-af36-d90c80272342)
 
 # Creating a GameEvent
-Go into the asset menu and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this.
+Go into the asset menu and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling it's constructor, this instance will have all the variables and methods of the class GameEvents that can be invoked like any other object.
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/eec501ce-e54f-4429-a2a3-0bc97c804abb)
 
