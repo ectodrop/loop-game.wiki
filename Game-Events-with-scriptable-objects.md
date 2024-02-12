@@ -4,6 +4,8 @@ The main thing ScriptableObjects provide us with is an object that does not need
 
 In the "ScriptableObjects" folder you will find a folder called "Events" the base class "GameEvent" lives here.
 
+![image](https://github.com/ectodrop/loop-game/assets/40843847/f81de1e0-9111-4bb0-af36-d90c80272342)
+
 # Creating a GameEvent
 Go into the asset menu and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this.
 
