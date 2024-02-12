@@ -15,7 +15,7 @@ The most common way to do events is with a Publisher/Subscriber pattern. You sho
 # Creating a GameEvent
 This project uses a custom solution by using ScriptableObjects as our event system.
 
-Go into the asset menu and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling its constructor, this instance will have all the variables and methods of the class GameEvents that can be invoked like any other object.
+Go into the asset menu, right-click, and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling its constructor, this instance will have all of its own variables and methods of the class GameEvents that can be invoked like any other object.
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/eec501ce-e54f-4429-a2a3-0bc97c804abb)
 
@@ -24,11 +24,11 @@ This should create an instance of the class GameEvent in the current directory a
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/6cdea122-5d24-4201-877f-2fc15be562ed)
 
 # Listening to a GameEvent
-In your Monobehaviour that wants to listen to the event, add a new field of type GameEvent and make it public, for the event that you want to trigger, make sure you call .addListener() and .removeListener() in OnEnable and OnDisable respectively.
+In your Monobehaviour that wants to listen to the event, add a new field of type GameEvent and make it public, for the event that you want to trigger, make sure you call `.AddListener()` and `.RemoveListener()` in OnEnable and OnDisable respectively.
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/f2bf81b8-19e3-4ae5-ba98-eb37cef4179c)
 
-Now in the inspector you can drag your GameEvent into the slot, or you can look it up in your asset folders by clicking the radio button on the left of the inspector field.
+Now in the inspector, you can drag your GameEvent into the slot, or you can look it up in your asset folders by clicking the radio button on the left of the inspector field.
 
 ![Recording2024-02-09220729-ezgif com-video-to-gif-converter](https://github.com/ectodrop/loop-game/assets/40843847/7c11e03f-f1ae-4e75-bf9f-7cc1a8385f37)
 
@@ -40,7 +40,7 @@ That's it! You are now listening to a GameEvent, of course nothing will happen y
 ![debugtutorial-ezgif com-video-to-gif-converter](https://github.com/ectodrop/loop-game/assets/40843847/9a208a02-b009-49fb-bfb7-65fbe4a79877)
 
 # Triggering a GameEvent
-Similarly to how you Listen to a GameEvent you can also Invoke a GameEvent anywhere in code. In your Monobehaviour script all you need to do is add a reference to a GameEvent and then call .TriggerEvent() when the event should be triggered for all listeners. You must drag and drop the ScriptableObject from your assets like you did when creating the listener.
+Similarly to how you Listen to a GameEvent, you can also Invoke a GameEvent anywhere in code. In your Monobehaviour script all you need to do is add a reference to a GameEvent and then call `.TriggerEvent()` when the event should be triggered for all listeners. You must drag and drop the ScriptableObject from your assets like you did when creating the listener.
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/2c2b324e-2926-4d1e-8a58-9657732abe5b)
 
