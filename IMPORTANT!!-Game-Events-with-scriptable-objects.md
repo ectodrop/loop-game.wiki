@@ -10,16 +10,16 @@ In the "ScriptableObjects" folder you will find a folder called "Events" and the
 To understand how we will be using events in this project you need to understand how ScriptableObjects work. You can think about ScriptableObjects as an OOP class that you can create instances of that live permanently in the assets. To create an instance of a ScriptableObject you DO NOT need to write any extra code, all of it is done through the "create" menu option when you right-click in the asset folder.
 
 # Publisher/Subscriber Model
-The most common way to do events is with a Publisher/Subscriber pattern. You should already be familiar with this through your OOP courses. But essentially, if an object called a "subscriber" wants to know of some event that happens it can add itself to a list of "listeners" and when the event actually happens, the publisher can just loop through the list of listeners and call a method on those listeners.
+The most common way to do events is with a Publisher/Subscriber pattern. You should already be familiar with this through your OOP courses. But essentially, if an object called a "subscriber" wants to know of some event that happens it can add itself to a list of "listeners" and when the event happens, the publisher can just loop through the list of listeners and call a method on those listeners.
 
 # Creating a GameEvent
 This project uses a custom solution by using ScriptableObjects as our event system.
 
-Go into the asset menu, right-click, and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling its constructor, this instance will have all of its own variables and methods of the class GameEvents that can be invoked like any other object.
+Go into the asset menu, right-click, and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling its constructor, this instance will have all of its variables and methods of the class GameEvents that can be invoked like any other object.
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/eec501ce-e54f-4429-a2a3-0bc97c804abb)
 
-This should create an instance of the class GameEvent in the current directory and you should name it something appropriate, in this case, I'll call it ExampleGameEvent. When you create a GameEvent it should be SINGULAR in use, for example if I want an event for when the power turns on and the back off I should create 2 GameEvents from the menu, one called "PowerOffEvent" and "PowerOnEvent".
+This should create an instance of the class GameEvent in the current directory and you should name it something appropriate, in this case, I'll call it ExampleGameEvent. When you create a GameEvent it should be SINGULAR in use, for example, if I want an event for when the power turns on and then back off I should create 2 GameEvents from the menu, one called "PowerOnEvent" and "PowerOffEvent".
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/6cdea122-5d24-4201-877f-2fc15be562ed)
 
