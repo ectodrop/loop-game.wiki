@@ -1,4 +1,4 @@
-Game events are something that is a pain to deal with in any unity project. With ScriptableObjects, we can mitigate some of those pain points.
+Event systems are something that is a pain to deal with in any unity project. With ScriptableObjects, we can mitigate some of those pain points.
 
 The main thing ScriptableObjects provide us with is an object that does not need to live in the scene but can still be referenced by scripts as if it were a game object.
 
@@ -6,8 +6,14 @@ In the "ScriptableObjects" folder you will find a folder called "Events" and the
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/f81de1e0-9111-4bb0-af36-d90c80272342)
 
+# What is a ScriptableObject?
+To understand how we will be using events in this project you need to understand how ScriptableObjects work. You can think about ScriptableObjects as an OOP class that you can create instances of that live permanently in the assets. To create an instance of a ScriptableObject you DO NOT need to write any extra code, all of it is done through the "create" menu option when you right-click in the asset folder.
+
+# Publisher/Subscriber Model
+The most common way to do events is with a Publisher/Subscriber pattern. You should already be familiar with this through your OOP courses. But essentially, if an object called a "subscriber" wants to know of some event that happens it can add itself to a list of "listeners" and when the event actually happens, the publisher can just loop through the list of listeners and call a method on those listeners.
+
 # Creating a GameEvent
-Go into the asset menu and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling it's constructor, this instance will have all the variables and methods of the class GameEvents that can be invoked like any other object.
+Go into the asset menu and highlight create, at the very top there should be a ScriptableObjects menu option where you can create a GameEvent, click this. If you are familiar with OOP this is the same thing as creating an "instance" of a class by calling its constructor, this instance will have all the variables and methods of the class GameEvents that can be invoked like any other object.
 
 ![image](https://github.com/ectodrop/loop-game/assets/40843847/eec501ce-e54f-4429-a2a3-0bc97c804abb)
 
@@ -23,6 +29,7 @@ In your Monobehaviour that wants to listen to the event, add a new field of type
 Now in the inspector you can drag your GameEvent into the slot, or you can look it up in your asset folders by clicking the radio button on the left of the inspector field.
 
 ![Recording2024-02-09220729-ezgif com-video-to-gif-converter](https://github.com/ectodrop/loop-game/assets/40843847/7c11e03f-f1ae-4e75-bf9f-7cc1a8385f37)
+
 
 # Debugging a GameEvent
 
